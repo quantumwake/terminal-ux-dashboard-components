@@ -1,6 +1,6 @@
 {
   "name": "@quantumwake/terminal-ux-dashboard-components",
-  "version": "0.1.32",
+  "version": "0.1.33",
   "description": "Dashboard, chart-builder and SQL-runner React components for the Alethic ISM apps. Capability-injected: the host wires the query/save/load/search fns. A full-capability host gets full CRUD; a read-only host that wires only theme + runQuery omits the logged-in-only verbs (save/edit/load) and renders read-only.",
   "license": "MIT",
   "author": "quantumwake.io",
@@ -31,6 +31,116 @@
         "types": "./dist/index.d.cts",
         "default": "./dist/index.cjs"
       }
+    },
+    "./format": {
+      "import": {
+        "types": "./dist/format.d.ts",
+        "default": "./dist/format.js"
+      },
+      "require": {
+        "types": "./dist/format.d.cts",
+        "default": "./dist/format.cjs"
+      }
+    },
+    "./views/MetricView": {
+      "import": {
+        "types": "./dist/views/MetricView.d.ts",
+        "default": "./dist/views/MetricView.js"
+      },
+      "require": {
+        "types": "./dist/views/MetricView.d.cts",
+        "default": "./dist/views/MetricView.cjs"
+      }
+    },
+    "./views/InsightView": {
+      "import": {
+        "types": "./dist/views/InsightView.d.ts",
+        "default": "./dist/views/InsightView.js"
+      },
+      "require": {
+        "types": "./dist/views/InsightView.d.cts",
+        "default": "./dist/views/InsightView.cjs"
+      }
+    },
+    "./views/BarView": {
+      "import": {
+        "types": "./dist/views/BarView.d.ts",
+        "default": "./dist/views/BarView.js"
+      },
+      "require": {
+        "types": "./dist/views/BarView.d.cts",
+        "default": "./dist/views/BarView.cjs"
+      }
+    },
+    "./views/PieView": {
+      "import": {
+        "types": "./dist/views/PieView.d.ts",
+        "default": "./dist/views/PieView.js"
+      },
+      "require": {
+        "types": "./dist/views/PieView.d.cts",
+        "default": "./dist/views/PieView.cjs"
+      }
+    },
+    "./views/LineView": {
+      "import": {
+        "types": "./dist/views/LineView.d.ts",
+        "default": "./dist/views/LineView.js"
+      },
+      "require": {
+        "types": "./dist/views/LineView.d.cts",
+        "default": "./dist/views/LineView.cjs"
+      }
+    },
+    "./views/SparklineView": {
+      "import": {
+        "types": "./dist/views/SparklineView.d.ts",
+        "default": "./dist/views/SparklineView.js"
+      },
+      "require": {
+        "types": "./dist/views/SparklineView.d.cts",
+        "default": "./dist/views/SparklineView.cjs"
+      }
+    },
+    "./views/ScatterView": {
+      "import": {
+        "types": "./dist/views/ScatterView.d.ts",
+        "default": "./dist/views/ScatterView.js"
+      },
+      "require": {
+        "types": "./dist/views/ScatterView.d.cts",
+        "default": "./dist/views/ScatterView.cjs"
+      }
+    },
+    "./views/HeatmapView": {
+      "import": {
+        "types": "./dist/views/HeatmapView.d.ts",
+        "default": "./dist/views/HeatmapView.js"
+      },
+      "require": {
+        "types": "./dist/views/HeatmapView.d.cts",
+        "default": "./dist/views/HeatmapView.cjs"
+      }
+    },
+    "./views/HeatmapPlusView": {
+      "import": {
+        "types": "./dist/views/HeatmapPlusView.d.ts",
+        "default": "./dist/views/HeatmapPlusView.js"
+      },
+      "require": {
+        "types": "./dist/views/HeatmapPlusView.d.cts",
+        "default": "./dist/views/HeatmapPlusView.cjs"
+      }
+    },
+    "./views/PivotView": {
+      "import": {
+        "types": "./dist/views/PivotView.d.ts",
+        "default": "./dist/views/PivotView.js"
+      },
+      "require": {
+        "types": "./dist/views/PivotView.d.cts",
+        "default": "./dist/views/PivotView.cjs"
+      }
     }
   },
   "files": [
@@ -57,7 +167,7 @@
     "@nivo/line": "^0.99.0",
     "@nivo/pie": "^0.99.0",
     "@nivo/scatterplot": "^0.99.0",
-    "@quantumwake/terminal-ux-components": "^0.3.5",
+    "@quantumwake/terminal-ux-components": "^0.3.5 || ^0.16.0 || ^0.17.0",
     "lucide-react": ">=0.4.0",
     "react": ">=17.0.0",
     "react-dom": ">=17.0.0",

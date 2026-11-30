@@ -42,6 +42,23 @@ import { DashboardProvider } from '@quantumwake/terminal-ux-dashboard-components
 a view named `data` over the state's dataset (a full host might run it against a
 SQL service `/query`; a read-only host against DuckDB-WASM `read_parquet`).
 
+## Importing one view
+
+Each view, and the format helpers, is also its own entry, so a host that
+needs one view does not load nivo, react-pivottable or codemirror for the
+rest:
+
+```ts
+import { MetricView } from '@quantumwake/terminal-ux-dashboard-components/views/MetricView';
+import { SparklineView } from '@quantumwake/terminal-ux-dashboard-components/views/SparklineView';
+import { formatBytes } from '@quantumwake/terminal-ux-dashboard-components/format';
+```
+
+Subpaths: `views/MetricView`, `views/InsightView`, `views/BarView`,
+`views/PieView`, `views/LineView`, `views/SparklineView`,
+`views/ScatterView`, `views/HeatmapView`, `views/HeatmapPlusView`,
+`views/PivotView`, and `format`. The root import is unchanged.
+
 ## Status
 
 - ✅ Capability contract (`DashboardProvider` / `useDashboard` / `useCapabilities`)
