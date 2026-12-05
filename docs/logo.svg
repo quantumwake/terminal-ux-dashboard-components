@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="terminal-ux-dashboard-components">
+  <title>terminal-ux-dashboard-components</title>
+  <!-- An opaque tile with a light rim, so it reads on light and dark pages. -->
+  <rect x="2" y="2" width="92" height="92" rx="18" fill="#16171b" stroke="#3a3d47" stroke-width="2"/>
+  <!-- The terminal half: a prompt and a cursor. -->
+  <path d="M20 21 L30 29 L20 37" fill="none" stroke="#f08a3c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="35" y="33" width="14" height="5" rx="2" fill="#f08a3c"/>
+  <!-- The dashboard half: rising bars on a baseline. -->
+  <rect x="24" y="58" width="12" height="18" rx="2" fill="#3987e5"/>
+  <rect x="42" y="48" width="12" height="28" rx="2" fill="#2fb380"/>
+  <rect x="60" y="36" width="12" height="40" rx="2" fill="#d9a43b"/>
+  <path d="M18 80 H78" stroke="#8b8f9a" stroke-width="3" stroke-linecap="round"/>
+</svg>
