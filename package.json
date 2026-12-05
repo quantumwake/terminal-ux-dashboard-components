@@ -1,6 +1,6 @@
 {
   "name": "@quantumwake/terminal-ux-dashboard-components",
-  "version": "0.1.35",
+  "version": "0.1.36",
   "description": "Dashboard, chart-builder and SQL-runner React components for the Alethic ISM apps. Capability-injected: the host wires the query/save/load/search fns. A full-capability host gets full CRUD; a read-only host that wires only theme + runQuery omits the logged-in-only verbs (save/edit/load) and renders read-only.",
   "license": "MIT",
   "author": "quantumwake.io",
@@ -167,7 +167,7 @@
     "@nivo/line": "^0.99.0",
     "@nivo/pie": "^0.99.0",
     "@nivo/scatterplot": "^0.99.0",
-    "@quantumwake/terminal-ux-components": "^0.3.5 || ^0.16.0 || ^0.17.0 || ^0.18.0 || ^0.19.0",
+    "@quantumwake/terminal-ux-components": "^0.3.5 || ^0.16.0 || ^0.17.0 || ^0.18.0 || ^0.19.0 || ^0.20.0",
     "lucide-react": ">=0.4.0",
     "react": ">=17.0.0",
     "react-dom": ">=17.0.0",
