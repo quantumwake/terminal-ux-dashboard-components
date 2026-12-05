@@ -18,10 +18,12 @@
   <a href="https://github.com/quantumwake/terminal-ux-dashboard-components/blob/main/src/index.ts"><img src="https://img.shields.io/badge/types-TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript types"></a>
   <a href="https://react.dev"><img src="https://img.shields.io/npm/dependency-version/@quantumwake/terminal-ux-dashboard-components/peer/react?style=flat-square&logo=react&label=react" alt="React peer dependency"></a>
   <a href="https://github.com/quantumwake/terminal-ux-dashboard-components/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT license"></a>
+  <a href="https://quantumwake.github.io/terminal-ux-dashboard-components/"><img src="https://img.shields.io/badge/examples-live-e8743b?style=flat-square&logo=githubpages&logoColor=white" alt="Live examples"></a>
   <a href="https://github.com/quantumwake/terminal-ux-dashboard-components"><img src="https://img.shields.io/github/stars/quantumwake/terminal-ux-dashboard-components?style=flat-square&logo=github&label=GitHub" alt="GitHub"></a>
 </p>
 
 <p align="center">
+  <a href="https://quantumwake.github.io/terminal-ux-dashboard-components/"><b>Live examples →</b></a> ·
   <a href="#install">Install</a> ·
   <a href="#setup">Setup</a> ·
   <a href="#quick-start">Quick start</a> ·
@@ -243,6 +245,8 @@ createRoot(document.getElementById('root')!).render(<App />);
 Column `type` controls the colour of the field pills: `string`, `int64`, `float64` and `bool` each get their own. Give the components a sized parent, because they fill their container.
 
 ## Gallery
+
+**Try every view in the browser: [quantumwake.github.io/terminal-ux-dashboard-components](https://quantumwake.github.io/terminal-ux-dashboard-components/)**, with a theme switcher. Run it locally with `npm run examples` (http://localhost:5180).
 
 The pictures come from [`examples/showcase/story.tsx`](examples/showcase/story.tsx), with fictional sample data and an in-memory `runQuery`, on the graphite theme. Run `npm run shots` to regenerate them.
 
@@ -502,6 +506,8 @@ npm test           # vitest (jsdom)
 npm run coverage   # vitest + v8 coverage (text + json-summary)
 npm run build      # tsup: ESM + CJS + .d.ts for the root, ./format and every ./views/* entry
 npm run shots      # regenerate docs/screenshots (needs local Chrome and the network)
+npm run examples   # build the examples site and serve it on http://localhost:5180
+npm run examples:build   # static site in examples/dist (GitHub Pages: .github/workflows/pages.yml)
 ```
 
 `examples/showcase/` holds the story behind the screenshots. It includes fictional sample data and `memoryQuery.ts`, a stand-in SQL engine for the showcase only. CI (`.github/workflows/ci.yml`) runs lint, test, build and `npm pack --dry-run` on every push and pull request to `main`. On pushes to `main` it also publishes the coverage badge to the `badges` branch. To release, `make version` bumps the patch version and creates a GitHub Release, and `publish.yml` then publishes to npm with provenance.
